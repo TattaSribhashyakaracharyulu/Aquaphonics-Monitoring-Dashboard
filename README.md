@@ -1,5 +1,5 @@
-🌱 Aquaponics IoT System
-📌 Project Overview
+ **Aquaponics IoT System**
+** Project Overview**
 
 Aquaponics is a sustainable agricultural system that integrates:
 
@@ -17,25 +17,25 @@ Clean water is circulated back to the fish tanks.
 
 This closed-loop system promotes eco-friendly food production, low water consumption, and efficient space utilization.
 
-🚀 Features
+ **Features**
 
-🌊 Water Recycling – reuses fish tank water for plant beds.
+ Water Recycling – reuses fish tank water for plant beds.
 
-🌱 Soil-less Plant Growth – hydroponic plant cultivation.
+ Soil-less Plant Growth – hydroponic plant cultivation.
 
-🔬 IoT Monitoring – real-time tracking of:
+ IoT Monitoring – real-time tracking of:
 
-pH levels
+ pH levels
 
-Water level
+ Water level
 
-Temperature
+ Temperature
 
-⚡ Automation – reduces manual effort in system management.
+ Automation – reduces manual effort in system management.
 
-🌍 Sustainability Focus – minimizes waste and optimizes resources.
+ Sustainability Focus – minimizes waste and optimizes resources.
 
-🛠️ Tech Stack
+** Tech Stack**
 
 Frontend: HTML, CSS, JavaScript
 
@@ -45,13 +45,13 @@ IoT Integration: Sensors for pH, water level, and temperature
 
 Automation: Microcontrollers (e.g., Arduino/ESP32/Raspberry Pi)
 
-📅 Timeline
+**Timeline**
 
 Start Date: January 2024
 
 Status: Prototype / Development
 
-📖 How It Works
+** How It Works**
 
 Fish live in tanks and release nutrient-rich waste.
 
@@ -63,7 +63,7 @@ Cleaned water is returned to the fish tanks.
 
 IoT sensors monitor the system and send real-time data.
 
-🌟 Benefits
+ **Benefits**
 
 Reduces water consumption compared to traditional farming.
 
@@ -73,7 +73,7 @@ Provides fresh vegetables and fish simultaneously.
 
 Efficient use of urban spaces (e.g., rooftops, small farms).
 
-🔮 Future Enhancements
+ **Future Enhancements**
 
 AI-based predictive analysis for plant and fish growth.
 
@@ -83,5 +83,5 @@ Solar-powered automation for energy efficiency.
 
 Expansion to larger community-scale models.
 
-👨‍💻 Contributors
+ **Contributors**
 Tatta Sribhashyakaracharyulu
