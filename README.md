@@ -1,87 +1,23 @@
- **Aquaponics IoT System**
-** Project Overview**
+# Aquaponics – A Recycling-Based Farming System 
 
-Aquaponics is a sustainable agricultural system that integrates:
+This project is about building a **sustainable farming system** using **Aquaponics**.  
+It combines **fish farming (aquaculture)** and **soilless plant growth (hydroponics)** into one cycle.  
 
-Aquaculture – raising fish in water tanks.
+Here’s how it works:  
+- Fish live in water tanks   
+- Their waste makes the water nutrient-rich  
+- That same water is pumped to the plants  
+- Plants absorb the nutrients and clean the water  
+- Clean water is recycled back to the fish tanks   
 
-Hydroponics – growing plants without soil.
+This process saves water, reduces waste, and makes farming **eco-friendly and efficient**.  
 
-The system creates a symbiotic environment where:
+### Tech Used
+- **Frontend:** HTML, CSS, JavaScript  
+- **Backend/Logic:** Python  
+- **IoT:** Sensors for monitoring pH, water levels, and temperature  
+- **Automation:** Basic control system to keep the environment balanced  
 
-Fish produce nutrient-rich waste.
-
-Plants absorb these nutrients, naturally filtering the water.
-
-Clean water is circulated back to the fish tanks.
-
-This closed-loop system promotes eco-friendly food production, low water consumption, and efficient space utilization.
-
- **Features**
-
- Water Recycling – reuses fish tank water for plant beds.
-
- Soil-less Plant Growth – hydroponic plant cultivation.
-
- IoT Monitoring – real-time tracking of:
-
- pH levels
-
- Water level
-
- Temperature
-
- Automation – reduces manual effort in system management.
-
- Sustainability Focus – minimizes waste and optimizes resources.
-
-** Tech Stack**
-
-Frontend: HTML, CSS, JavaScript
-
-Backend: Python
-
-IoT Integration: Sensors for pH, water level, and temperature
-
-Automation: Microcontrollers (e.g., Arduino/ESP32/Raspberry Pi)
-
-**Timeline**
-
-Start Date: January 2024
-
-Status: Prototype / Development
-
-** How It Works**
-
-Fish live in tanks and release nutrient-rich waste.
-
-The water is circulated to the plant beds.
-
-Plants absorb nutrients and grow without soil.
-
-Cleaned water is returned to the fish tanks.
-
-IoT sensors monitor the system and send real-time data.
-
- **Benefits**
-
-Reduces water consumption compared to traditional farming.
-
-Encourages sustainable and eco-friendly food production.
-
-Provides fresh vegetables and fish simultaneously.
-
-Efficient use of urban spaces (e.g., rooftops, small farms).
-
- **Future Enhancements**
-
-AI-based predictive analysis for plant and fish growth.
-
-Mobile app dashboard for real-time system control.
-
-Solar-powered automation for energy efficiency.
-
-Expansion to larger community-scale models.
-
- **Contributors**
-Tatta Sribhashyakaracharyulu
+### Why I Built This
+I wanted to explore how technology can make agriculture smarter and more sustainable.  
+This project gave me hands-on experience with **IoT automation, sensors, and full-cycle system design** while tackling a **real-world problem of resource-efficient food production**.  
